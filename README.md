@@ -12,6 +12,12 @@ Remote freelance — CRM, sales operations, account setup, data, design and auto
 - **Design & Content** — product labels, tickets, promos and short videos for local businesses.
 - **Admin & Contracts** — collaboration contracts, work tracking boards, documented processes.
 
+## Projects
+
+- **A-H Logistic — Android app** — Kotlin app for dispatch and delivery coordination. [View repository](https://github.com/sekoner0121-art/A-H-logistic)
+- **Backend API** — REST backend in development for the app: authentication, orders, clients and payment tracking.
+- **App page** — product page in development to present the app, features and screenshots.
+
 ## Work delivered
 
 - **CRM & client tracking system** — Notion database with 535 client records, renewal tracker with daily follow-up workflow and prefilled WhatsApp outreach links.
