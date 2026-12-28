@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hugo Sánchez
 
-<!--
-**sekoner0121-art/sekoner0121-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Logistics, CRM and sales operations — Aguascalientes, Mexico.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **CRM & Automation** — Notion CRM, WhatsApp Business follow-up, client renewal tracking systems.
+- **Sales Operations** — client databases, renewal campaigns, delivery and payment follow-up.
+- **Logistics & Delivery** — last-mile delivery coordination, route and dispatch support.
+- **Design & Content** — product labels, tickets, promos and short videos for local businesses.
+- **Admin & Contracts** — collaboration contracts, work tracking boards, documented processes.
+
+## Featured project
+
+- [A-H Logistic](https://github.com/sekoner0121-art/A-H-logistic) — Android app (Kotlin) for logistics and dispatch coordination.
+
+## Contact
+
+Through GitHub only. No personal email, phone or client data is published here.
