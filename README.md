@@ -17,6 +17,7 @@ Remote freelance — CRM, sales operations, account setup, data, design and auto
 - **A-H Logistic — Android app** — Kotlin app for dispatch and delivery coordination. [View repository](https://github.com/sekoner0121-art/A-H-logistic)
 - **Backend API** — REST backend delivered Dec 2026 for the app: authentication, orders, clients and payment tracking. [View repository](https://github.com/sekoner0121-art/team-tasks-backend)
 - **Team tasks backend** — task tracking system for a remote team: assigned tasks, progress percentages, contract and payment milestones. [View repository](https://github.com/sekoner0121-art/team-tasks-backend)
+- **Favores — Task Marketplace MVP** — pide una tarea, alguien la hace: post a job, accept, track progress, escrow payment released on completion with 10% platform commission. [View repository](https://github.com/sekoner0121-art/team-tasks-backend)
 - **App page** — product page delivered Dec 2026 to present the app, features and screenshots. [View repository](https://github.com/sekoner0121-art/a-h-logistic-app-page)
 
 ## Work delivered
