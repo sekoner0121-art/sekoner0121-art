@@ -28,7 +28,8 @@ Logistics, CRM and sales operations — Aguascalientes, Mexico.
 
 - **Nov 2026 — Sales restart:** 5 closed sales, $2,950 MXN collected, cash on delivery, personal delivery and follow-up.
 - **Nov–Dec 2026 — CRM build:** 535 client records organized in Notion, daily renewal follow-up workflow running since Nov 2026.
-- **Dec 2026 — Freelance services:** account setup and referral work delivered for international clients, paid in USDT.
+- **Nov 2026 — Data collection samples:** delivery-order data samples collected and delivered for an international client, paid in USDT (18 USDT advance received).
+- **Dec 2026 — Freelance services:** account setup delivered for an international client, 50 USDT received on Dec 7, 2026.
 - **Dec 2026 — Design and content:** print-ready labels, sales tickets, promotional images and product videos delivered.
 - **Ongoing:** logistics coordination, CRM operations and content production, Aguascalientes, Mexico.
 
