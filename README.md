@@ -24,6 +24,14 @@ Logistics, CRM and sales operations — Aguascalientes, Mexico.
 - **Admin & contracts** — collaboration contract drafting (Spanish/English), team task boards with progress tracking, documented work backups.
 - **Automation & tooling** — voice-assistant call script design, scrcpy phone mirroring setup, video production pipeline with audio verification.
 
+## Results and timeline
+
+- **Nov 2026 — Sales restart:** 5 closed sales, $2,950 MXN collected, cash on delivery, personal delivery and follow-up.
+- **Nov–Dec 2026 — CRM build:** 535 client records organized in Notion, daily renewal follow-up workflow running since Nov 2026.
+- **Dec 2026 — Freelance services:** account setup and referral work delivered for international clients, paid in USDT.
+- **Dec 2026 — Design and content:** print-ready labels, sales tickets, promotional images and product videos delivered.
+- **Ongoing:** logistics coordination, CRM operations and content production, Aguascalientes, Mexico.
+
 ## Contact
 
 Through GitHub only. No personal email, phone or client data is published here.
